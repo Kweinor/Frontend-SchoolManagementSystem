@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+.step-item{
+    display: flex;
+position: relative;
+justify-content: center;
+flex-direction: column;
+width: 13em;
+align-items: center;
+
+
+}
+.step-item:not(:last-child):before{
+    content: "";
+    position: absolute;
+    top: 20%;
+    left: 50%;
+    background: #000;
+    width:100%;
+    --tw-translate-y:-50% ;
+    height: 3px;
+}
+.step{
+    text-align: center;
+   z-index: 10;
+   width: 30px;
+   height: 30px;
+   display: flex;
+   position: relative;
+   border-radius: 50px;
+   justify-content: center;
+   align-items: center;
+
+   background-color: #c4b4b4eb;
+   font-weight:bold;
+}
+.active .step{
+    background-color: rgb(39, 39, 240);
+}
+.complete .step{
+    background-color: blue;
+}
+.complete::before,
+.active::before{
+background-color: blue;
+}
